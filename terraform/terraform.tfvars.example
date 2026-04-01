@@ -1,0 +1,7 @@
+domain_name        = "example.com"
+route53_zone_id    = "Z0123456789ABCDEFGHIJ"
+aws_region         = "us-east-1"
+email_recipients   = ["*@example.com"]
+raw_bucket_name    = "my-raw-emails"
+parsed_bucket_name = "my-parsed-emails"
+ecr_image_uri      = "123456789012.dkr.ecr.us-east-1.amazonaws.com/email-parser:latest"
